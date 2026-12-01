@@ -1,0 +1,457 @@
+{
+ "rink_id": "ginga",
+ "created_on": "2026-12-01",
+ "used_on": "2026-12-01",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 3890,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 4020,
+  "output_tokens_details": {
+   "thinking_tokens": 889
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "result": {
+  "year": 2027,
+  "month": 1,
+  "days": [
+   {
+    "date": "2027-01-01",
+    "status": "closed",
+    "sessions": [],
+    "resurfacing": [],
+    "note": "休館日（12/31〜1/1）"
+   },
+   {
+    "date": "2027-01-02",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-03",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-04",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-05",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-06",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-07",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）"
+   },
+   {
+    "date": "2027-01-08",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-09",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "9:00-10:30 幼児スケート教室（1/4）【申込制】"
+   },
+   {
+    "date": "2027-01-10",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": "7:00-9:00 早朝スケート教室"
+   },
+   {
+    "date": "2027-01-11",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-12",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）"
+   },
+   {
+    "date": "2027-01-13",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-14",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）"
+   },
+   {
+    "date": "2027-01-15",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-16",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "9:00-10:30 幼児スケート教室（2/4）【申込制】"
+   },
+   {
+    "date": "2027-01-17",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": "7:00-9:00 早朝スケート教室"
+   },
+   {
+    "date": "2027-01-18",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-19",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）"
+   },
+   {
+    "date": "2027-01-20",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-21",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）"
+   },
+   {
+    "date": "2027-01-22",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-23",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "9:00-10:30 幼児スケート教室（3/4）【申込制】"
+   },
+   {
+    "date": "2027-01-24",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": "7:00-9:00 早朝スケート教室"
+   },
+   {
+    "date": "2027-01-25",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-26",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）"
+   },
+   {
+    "date": "2027-01-27",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": "9:00-11:30 および 12:30-15:00 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-28",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "17:30",
+      "note": "9:00-11:30 はリンク2/3を小学校スケート教室で使用"
+     }
+    ],
+    "resurfacing": [],
+    "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）"
+   },
+   {
+    "date": "2027-01-29",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "19:30",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-30",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "08:30",
+      "end": "15:00",
+      "note": "団体貸切のため15:00まで営業"
+     }
+    ],
+    "resurfacing": [],
+    "note": "基礎スケート相模原教室。9:00-10:30 幼児スケート教室（4/4）【申込制】"
+   },
+   {
+    "date": "2027-01-31",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:30",
+      "end": "19:30",
+      "note": "10:30-15:30 指導員が巡回レッスン"
+     }
+    ],
+    "resurfacing": [],
+    "note": "7:00-9:00 早朝スケート教室"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "PDFのテキストは文字が欠けており、行と日付の対応を並び順から推測した。1/1は休館日の表記（12/31〜1/1）から closed とした。整氷時刻の記載はなく、resurfacing は空。設備不具合などで急に休止する場合がある旨の注意書きあり。"
+ }
+}
