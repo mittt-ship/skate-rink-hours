@@ -4,7 +4,7 @@
    "aqua": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "ai",
     "note": "お知らせ欄より：元日のため全館休館",
@@ -16,7 +16,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -28,7 +28,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -40,7 +40,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "ai",
     "note": "休館日（12/31〜1/1）",
@@ -52,7 +52,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -64,7 +64,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -83,7 +83,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -102,7 +102,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -114,7 +114,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -126,7 +126,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -138,7 +138,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -150,7 +150,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -162,7 +162,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -174,7 +174,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "休場日",
@@ -186,7 +186,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -200,7 +200,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -219,7 +219,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -231,7 +231,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -243,7 +243,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -262,7 +262,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -274,7 +274,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -293,7 +293,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -312,7 +312,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -324,7 +324,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -336,7 +336,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -348,7 +348,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -360,7 +360,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -372,7 +372,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -384,7 +384,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -403,7 +403,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -417,7 +417,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -436,7 +436,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -448,7 +448,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -460,7 +460,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -479,7 +479,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -491,7 +491,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -510,7 +510,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -529,7 +529,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -541,7 +541,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -553,7 +553,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -565,7 +565,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -577,7 +577,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -589,7 +589,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -601,7 +601,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -620,7 +620,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -634,7 +634,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -653,7 +653,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -665,7 +665,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -677,7 +677,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -696,7 +696,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -708,7 +708,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -727,7 +727,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -746,7 +746,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -758,7 +758,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -770,7 +770,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -782,7 +782,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -794,7 +794,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -806,7 +806,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -818,7 +818,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -837,7 +837,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -851,7 +851,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -870,7 +870,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -882,7 +882,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -894,7 +894,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -913,7 +913,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -925,7 +925,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -944,7 +944,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -963,7 +963,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -975,7 +975,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -987,7 +987,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -999,7 +999,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1011,7 +1011,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1023,7 +1023,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1035,7 +1035,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1054,7 +1054,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1068,7 +1068,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1087,7 +1087,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1099,7 +1099,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1111,7 +1111,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1130,7 +1130,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1142,7 +1142,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1161,7 +1161,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1180,7 +1180,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1192,7 +1192,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1204,7 +1204,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1216,7 +1216,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1228,7 +1228,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1240,7 +1240,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1252,7 +1252,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1271,7 +1271,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1285,7 +1285,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1304,7 +1304,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1316,7 +1316,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1328,7 +1328,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -1347,7 +1347,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1359,7 +1359,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1378,7 +1378,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1397,7 +1397,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1409,7 +1409,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1421,7 +1421,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1433,7 +1433,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1445,7 +1445,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1457,7 +1457,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1469,7 +1469,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1488,7 +1488,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1502,7 +1502,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1521,7 +1521,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1533,7 +1533,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1545,7 +1545,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1564,7 +1564,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1576,7 +1576,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1595,7 +1595,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1614,7 +1614,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1626,7 +1626,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1638,7 +1638,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1650,7 +1650,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1662,7 +1662,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1674,7 +1674,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1686,7 +1686,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1705,7 +1705,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1719,7 +1719,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1738,7 +1738,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1750,7 +1750,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1762,7 +1762,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（1/4）【申込制】",
@@ -1781,7 +1781,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1793,7 +1793,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1812,7 +1812,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1831,7 +1831,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1843,7 +1843,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1855,7 +1855,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1867,7 +1867,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1879,7 +1879,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1891,7 +1891,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1903,7 +1903,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1922,7 +1922,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1936,7 +1936,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1955,7 +1955,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1967,7 +1967,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1979,7 +1979,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -1998,7 +1998,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2010,7 +2010,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2029,7 +2029,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2048,7 +2048,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2060,7 +2060,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2072,7 +2072,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2084,7 +2084,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2096,7 +2096,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2108,7 +2108,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2120,7 +2120,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2139,7 +2139,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2153,7 +2153,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2172,7 +2172,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2184,7 +2184,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2196,7 +2196,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2215,7 +2215,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2227,7 +2227,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2246,7 +2246,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2265,7 +2265,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2277,7 +2277,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2289,7 +2289,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2301,7 +2301,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2313,7 +2313,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2325,7 +2325,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2337,7 +2337,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2356,7 +2356,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2370,7 +2370,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2389,7 +2389,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2401,7 +2401,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2413,7 +2413,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -2432,7 +2432,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2444,7 +2444,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2463,7 +2463,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2482,7 +2482,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2494,7 +2494,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2506,7 +2506,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2518,7 +2518,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2530,7 +2530,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2542,7 +2542,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2554,7 +2554,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2573,7 +2573,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2587,7 +2587,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2606,7 +2606,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2618,7 +2618,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2630,7 +2630,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2649,7 +2649,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2661,7 +2661,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2680,7 +2680,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2699,7 +2699,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2711,7 +2711,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2723,7 +2723,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2735,7 +2735,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2747,7 +2747,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2759,7 +2759,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2771,7 +2771,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2790,7 +2790,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2804,7 +2804,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2823,7 +2823,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2835,7 +2835,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2847,7 +2847,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -2866,7 +2866,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2878,7 +2878,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2897,7 +2897,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2916,7 +2916,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2928,7 +2928,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2940,7 +2940,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2952,7 +2952,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2964,7 +2964,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2976,7 +2976,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2988,7 +2988,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3007,7 +3007,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3021,7 +3021,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3040,7 +3040,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3052,7 +3052,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3064,7 +3064,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3083,7 +3083,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3095,7 +3095,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3114,7 +3114,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3133,7 +3133,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3145,7 +3145,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3157,7 +3157,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3169,7 +3169,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3181,7 +3181,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3193,7 +3193,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3205,7 +3205,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3224,7 +3224,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3238,7 +3238,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3257,7 +3257,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3269,7 +3269,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3281,7 +3281,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（2/4）【申込制】",
@@ -3300,7 +3300,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3312,7 +3312,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3331,7 +3331,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3350,7 +3350,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3362,7 +3362,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3374,7 +3374,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3386,7 +3386,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3398,7 +3398,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3410,7 +3410,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3422,7 +3422,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3441,7 +3441,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3455,7 +3455,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3474,7 +3474,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3486,7 +3486,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3498,7 +3498,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -3517,7 +3517,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3529,7 +3529,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3548,7 +3548,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3567,7 +3567,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3579,7 +3579,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3591,7 +3591,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3603,7 +3603,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3615,7 +3615,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3627,7 +3627,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3639,7 +3639,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3658,7 +3658,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3672,7 +3672,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3691,7 +3691,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3703,7 +3703,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3715,7 +3715,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3734,7 +3734,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3746,7 +3746,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3765,7 +3765,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3784,7 +3784,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3796,7 +3796,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3808,7 +3808,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3820,7 +3820,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3832,7 +3832,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3844,7 +3844,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -3856,7 +3856,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3875,7 +3875,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3889,7 +3889,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3908,7 +3908,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3920,7 +3920,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3932,7 +3932,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -3951,7 +3951,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3963,7 +3963,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3982,7 +3982,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4001,7 +4001,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4013,7 +4013,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4025,7 +4025,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4037,7 +4037,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4049,7 +4049,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4061,7 +4061,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4073,7 +4073,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4092,7 +4092,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4106,7 +4106,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4125,7 +4125,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4137,7 +4137,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4149,7 +4149,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4168,7 +4168,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4180,7 +4180,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4199,7 +4199,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4218,7 +4218,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4230,7 +4230,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4242,7 +4242,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4254,7 +4254,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4266,7 +4266,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4278,7 +4278,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4290,7 +4290,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4309,7 +4309,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4323,7 +4323,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4342,7 +4342,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4354,7 +4354,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4366,7 +4366,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -4385,7 +4385,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4397,7 +4397,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4416,7 +4416,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4435,7 +4435,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4447,7 +4447,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4459,7 +4459,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4471,7 +4471,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4483,7 +4483,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4495,7 +4495,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4507,7 +4507,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4526,7 +4526,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4540,7 +4540,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4559,7 +4559,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4571,7 +4571,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4583,7 +4583,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4602,7 +4602,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4614,7 +4614,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4633,7 +4633,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4652,7 +4652,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4664,7 +4664,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4676,7 +4676,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4688,7 +4688,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4700,7 +4700,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4712,7 +4712,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4724,7 +4724,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4743,7 +4743,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4757,7 +4757,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4776,7 +4776,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4788,7 +4788,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4800,7 +4800,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（3/4）【申込制】",
@@ -4819,7 +4819,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4831,7 +4831,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4850,7 +4850,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4869,7 +4869,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4881,7 +4881,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4893,7 +4893,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4905,7 +4905,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4917,7 +4917,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4929,7 +4929,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4941,7 +4941,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4960,7 +4960,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4974,7 +4974,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4993,7 +4993,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5005,7 +5005,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5017,7 +5017,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -5036,7 +5036,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5048,7 +5048,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5067,7 +5067,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5086,7 +5086,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5098,7 +5098,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5110,7 +5110,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5122,7 +5122,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5134,7 +5134,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5146,7 +5146,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5158,7 +5158,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5177,7 +5177,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5191,7 +5191,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5210,7 +5210,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5222,7 +5222,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5234,7 +5234,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5253,7 +5253,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5265,7 +5265,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5284,7 +5284,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5303,7 +5303,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5315,7 +5315,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5327,7 +5327,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5339,7 +5339,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5351,7 +5351,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5363,7 +5363,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5375,7 +5375,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5394,7 +5394,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5408,7 +5408,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5427,7 +5427,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5439,7 +5439,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5451,7 +5451,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -5470,7 +5470,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5482,7 +5482,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5501,7 +5501,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5520,7 +5520,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5532,7 +5532,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5544,7 +5544,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5556,7 +5556,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5568,7 +5568,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5580,7 +5580,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5592,7 +5592,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5611,7 +5611,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5625,7 +5625,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5644,7 +5644,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5656,7 +5656,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5668,7 +5668,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5687,7 +5687,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5699,7 +5699,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5718,7 +5718,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5737,7 +5737,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5749,7 +5749,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5761,7 +5761,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5773,7 +5773,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5785,7 +5785,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5797,7 +5797,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5809,7 +5809,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5828,7 +5828,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5842,7 +5842,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5861,7 +5861,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5873,7 +5873,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5885,7 +5885,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -5904,7 +5904,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5916,7 +5916,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5935,7 +5935,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5954,7 +5954,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5966,7 +5966,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5978,7 +5978,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5990,7 +5990,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6002,7 +6002,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6014,7 +6014,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6026,7 +6026,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6045,7 +6045,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6059,7 +6059,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6078,7 +6078,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6090,7 +6090,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6102,7 +6102,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6121,7 +6121,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6133,7 +6133,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6152,7 +6152,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6171,7 +6171,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6183,7 +6183,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6195,7 +6195,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6207,7 +6207,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6219,7 +6219,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6231,7 +6231,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6243,7 +6243,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6262,7 +6262,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6276,7 +6276,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6295,7 +6295,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6307,7 +6307,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6319,7 +6319,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "基礎スケート相模原教室。9:00-10:30 幼児スケート教室（4/4）【申込制】",
@@ -6338,7 +6338,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6350,7 +6350,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6369,7 +6369,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6388,7 +6388,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6400,7 +6400,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6412,7 +6412,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6424,7 +6424,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6436,7 +6436,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6448,7 +6448,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6460,7 +6460,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6479,7 +6479,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6493,7 +6493,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6512,7 +6512,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6524,7 +6524,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6536,7 +6536,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -6555,7 +6555,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6567,7 +6567,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6586,7 +6586,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6605,7 +6605,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6617,7 +6617,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6629,7 +6629,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6641,7 +6641,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6653,7 +6653,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6665,7 +6665,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6677,7 +6677,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6696,7 +6696,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-02T05:51:13+09:00",
+    "fetched_at": "2026-12-02T15:47:55+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
