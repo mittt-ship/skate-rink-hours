@@ -1,0 +1,115 @@
+{
+ "rink_id": "aqua-news",
+ "created_on": "2026-12-11",
+ "used_on": "2026-12-11",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 1312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 842,
+  "output_tokens_details": {
+   "thinking_tokens": 325
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "result": {
+  "exceptions": [
+   {
+    "date": "2026-12-11",
+    "status": "closed",
+    "sessions": [],
+    "note": "全館休館(大会開催のため)"
+   },
+   {
+    "date": "2026-12-12",
+    "status": "closed",
+    "sessions": [],
+    "note": "全館休館(大会開催のため)"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "closed",
+    "sessions": [],
+    "note": "全館休館(大会開催のため)"
+   },
+   {
+    "date": "2026-12-19",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:00",
+      "end": "15:30",
+      "note": ""
+     }
+    ],
+    "note": "時間短縮(大会開催のため)"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "10:00",
+      "end": "18:00",
+      "note": ""
+     }
+    ],
+    "note": "時間変更(短期教室開催のため)"
+   },
+   {
+    "date": "2026-12-25",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "10:00",
+      "end": "18:00",
+      "note": ""
+     }
+    ],
+    "note": "時間変更(短期教室開催のため)"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "10:00",
+      "end": "18:00",
+      "note": ""
+     }
+    ],
+    "note": "時間変更(短期教室開催のため)"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "09:00",
+      "end": "15:00",
+      "note": ""
+     }
+    ],
+    "note": "時間短縮(年末営業)"
+   },
+   {
+    "date": "2027-01-01",
+    "status": "closed",
+    "sessions": [],
+    "note": "全館休館(元日)"
+   }
+  ]
+ }
+}
