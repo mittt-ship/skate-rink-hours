@@ -109,3 +109,19 @@ def test_higashiyamato_images_found_even_if_file_name_changes():
     docs = documents.higashiyamato_images(html, base, dt.date(2026, 12, 1))
     assert [(y, m) for y, m, _, _ in docs] == [(2026, 11), (2027, 1)]
     assert docs[0][2] == "https://www.seibu-leisure.co.jp/image/calendar_nov.jpg"
+
+
+def test_shinyoko_access_block_is_not_unpublished(monkeypatch):
+    from skate.sources import documents
+    monkeypatch.setattr(documents, "fetch_text", lambda url: "<html><iframe>Request unsuccessful. Incapsula incident ID</iframe></html>")
+    import pytest
+    with pytest.raises(documents.AccessBlocked):
+        documents.find_documents("shinyoko", TODAY)
+
+
+def test_yokohama_month_link_with_space(monkeypatch):
+    from skate.sources import documents
+    html = '<a href="/wp-content/uploads/2026/11/x-1.pdf">★2027年 1月の一般滑走営業カレンダー</a>'
+    monkeypatch.setattr(documents, "fetch_text", lambda url: html)
+    docs = documents.find_documents("yokohama", TODAY)
+    assert [(y, m) for y, m, _, _ in docs] == [(2027, 1)]

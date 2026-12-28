@@ -47,6 +47,16 @@ def higashiyamato(today, end, url, hour):
     return days
 
 
+def blocked_ok(rid, today, end, url):
+    """サイトがアクセス制限をかけている施設は、制限を回避せず「取得できない」と表示する。"""
+    try:
+        return documents.fetch_monthly(RINK_BY_ID[rid], today, end, today)
+    except documents.AccessBlocked as e:
+        warnings[rid] = str(e)
+        note = "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください"
+        return {d: simple_day(UNKNOWN, url, note) for d in date_range(today, end)}
+
+
 def main():
     now = now_jst()
     today = now.date()
@@ -61,7 +71,7 @@ def main():
         manual, manual_error = {}, f"{type(e).__name__}: {e}"
 
     sources = {
-        "jingu": lambda url: html_pages.fetch_jingu(today, end, url, today),
+        "jingu": lambda url: with_news("jingu", html_pages.fetch_jingu(today, end, url, today), today, end),
         "daido": lambda url: html_pages.fetch_daido(today, end, url, today),
         "higashiyamato": lambda url: higashiyamato(today, end, url, now.hour),
         "maorink": lambda url: calendars.fetch_maorink(today, end, url),
@@ -69,7 +79,7 @@ def main():
         "edogawa": lambda url: html_pages.fetch_edogawa(today, end, url, today),
         "mfice": lambda url: documents.fetch_monthly(RINK_BY_ID["mfice"], today, end, today),
         "aqua": lambda url: with_news("aqua", rules.aqua(today, end, url), today, end),
-        "shinyoko": lambda url: documents.fetch_monthly(RINK_BY_ID["shinyoko"], today, end, today),
+        "shinyoko": lambda url: blocked_ok("shinyoko", today, end, url),
         "yokohama": lambda url: documents.fetch_monthly(RINK_BY_ID["yokohama"], today, end, today),
         "ginga": lambda url: documents.fetch_monthly(
             RINK_BY_ID["ginga"], today, end, today,

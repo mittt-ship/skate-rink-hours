@@ -89,6 +89,10 @@ def _drive_download(url: str) -> str:
     return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else url
 
 
+class AccessBlocked(RuntimeError):
+    """施設のサイトが自動取得を受け付けていない（アクセス制限の画面が返った）。"""
+
+
 def _guess_year(month: int, today: dt.date) -> int:
     """年の書かれていない「N月」を、今日に近い年として解釈する（12月に1月分が出ても翌年になる）。"""
     year = today.year
@@ -144,13 +148,15 @@ def find_documents(rink_id: str, today: dt.date) -> list[tuple[int, int, str, st
     elif rink_id == "shinyoko":
         base = "https://www.princehotels.co.jp/skate/shinyokohama/general.html"
         html = fetch_text(base)
+        if "Incapsula" in html or "一般滑走" not in html:
+            raise AccessBlocked("公式サイトが自動での取得を制限しているため、情報を取得できません")
         for href, yy, mm in set(re.findall(r"((?:https?://[^\"'\s]+/)?pdf/g_schedule_(\d{2})(\d{2})\.pdf)", html)):
             docs.append((2000 + int(yy), int(mm), _abs(base, href), "application/pdf"))
     elif rink_id == "yokohama":
         base = "https://yokohama-icearena.jp/topics/?p=8216"
         soup = BeautifulSoup(fetch_text(base), "html.parser")
         for a in soup.find_all("a", href=True):
-            m = re.search(r"(\d{4})年(\d{1,2})月", normalize(a.get_text()))
+            m = re.search(r"(\d{4})\s*年\s*(\d{1,2})\s*月", normalize(a.get_text()))
             if m and a["href"].lower().endswith(".pdf"):
                 docs.append((int(m.group(1)), int(m.group(2)), _abs(base, a["href"]), "application/pdf"))
     elif rink_id == "ginga":
@@ -252,15 +258,38 @@ NEWS_SOURCES = {
                    "10月〜5月。平日13:00〜19:00、土日祝9:00〜17:00。10・11・4・5月の水曜は休場"),
     "aqua": ("http://www.aquarink-chiba.jp/news01/news.php", "li",
              "毎日9:00〜18:00"),
+    "jingu": ("https://meijijingugaien-iceskating.com/news/", None,
+              "通年営業。平日13:00〜18:00、土日祝10:00〜18:00"),
 }
+# 一覧には題名しかないため、題名がこれに合う記事の本文を開いて読む施設
+NEWS_FOLLOW = {
+    "jingu": re.compile(r"年末年始|特別営業|営業時間|営業について|営業のお知らせ|休業|休館"),
+}
+
+
+def _news_text(rid: str, page_url: str, selector) -> str:
+    html = fetch_text(page_url)
+    soup = BeautifulSoup(html, "html.parser")
+    if rid not in NEWS_FOLLOW:
+        return "\n\n".join(b for b in (normalize(x.get_text(" ")) for x in soup.select(selector)) if b)
+    texts, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        title = normalize(a.get_text(" "))
+        href = _abs(page_url, a["href"])
+        if NEWS_FOLLOW[rid].search(title) and href not in seen and href.rstrip("/") != page_url.rstrip("/"):
+            seen.add(href)
+            if len(seen) > 4:  # 新しい順に並んでいるので、最近の数件だけ
+                break
+            art = BeautifulSoup(fetch_text(href), "html.parser")
+            body = art.find("main") or art.find("article") or art.body or art
+            texts.append(f"【{title}】\n" + normalize(body.get_text(" ")))
+    return "\n\n".join(texts)
 
 
 def apply_news_exceptions(rink: dict, planned: dict, today: dt.date, end: dt.date) -> dict:
     rid = rink["id"]
     page_url, selector, normal = NEWS_SOURCES[rid]
-    soup = BeautifulSoup(fetch_text(page_url), "html.parser")
-    blocks = [normalize(b.get_text(" ")) for b in soup.select(selector)]
-    text = "\n\n".join(b for b in blocks if b)[:12000]
+    text = _news_text(rid, page_url, selector)[:12000]
     if not text:
         return planned
     prompt = NEWS_PROMPT.format(name=rink["name"], today=today.isoformat(), end=end.isoformat(), normal=normal)
