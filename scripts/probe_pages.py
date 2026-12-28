@@ -10,14 +10,8 @@ OUT = Path("probe_results/pages2")
 OUT.mkdir(parents=True, exist_ok=True)
 UA = "skate-rink-hours/0.1 (family schedule viewer; github.com/mittt-ship/skate-rink-hours)"
 URLS = [
-    "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "https://mf-ice.com/",
-    "https://yokohama-icearena.jp/topics/?p=8216",
-    "https://yokohama-icearena.jp/topics/",
-    "https://meijijingugaien-iceskating.com/",
-    "https://meijijingugaien-iceskating.com/news/",
-    "http://www.aquarink-chiba.jp/news01/news.php",
-    "https://www.miya-sp.jp/topics/news/",
+    "https://meijijingugaien-iceskating.com/news/2026_27info/",
+    "https://www.princehotels.co.jp/robots.txt",
 ]
 index = {}
 for i, url in enumerate(URLS):
