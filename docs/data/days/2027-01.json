@@ -4,7 +4,7 @@
    "aqua": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "お知らせ欄より：元日のため全館休館",
@@ -16,7 +16,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：リンクメンテナンス",
@@ -28,7 +28,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -47,7 +47,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "休館日（12/31〜1/1）",
@@ -59,7 +59,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般滑走お休み",
@@ -69,28 +69,28 @@
     "status": "closed"
    },
    "jingu": {
-    "basis": "planned",
+    "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
-    "method": "",
-    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "method": "ai",
+    "note": "お知らせ欄より：年末年始特別営業(元日、営業開始30分前より入場可能)",
     "resurfacing": [],
     "sessions": [
      {
       "end": "18:00",
-      "note": "",
+      "note": "整氷 14:30・16:15",
       "rink": "main",
-      "start": "10:00"
+      "start": "12:00"
      }
     ],
-    "source_url": "https://meijijingugaien-iceskating.com/",
+    "source_url": "https://meijijingugaien-iceskating.com/news/",
     "status": "open"
    },
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -109,7 +109,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -128,7 +128,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -153,7 +153,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -165,7 +165,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -190,19 +190,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -214,7 +214,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "休場日",
@@ -226,21 +226,21 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "年始休業",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "closed"
    }
   },
   "2027-01-02": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -259,7 +259,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -278,7 +278,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -297,7 +297,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -316,7 +316,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -335,7 +335,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -354,7 +354,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -373,7 +373,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "高校生以下滑走無料(滑走料のみ。貸し靴等は別料金)",
@@ -392,7 +392,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -417,7 +417,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -429,7 +429,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -454,19 +454,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -485,7 +485,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -504,21 +504,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 12:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-03": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -537,7 +547,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -556,7 +566,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -575,7 +585,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -594,7 +604,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -613,7 +623,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -632,7 +642,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -651,7 +661,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -670,7 +680,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -695,7 +705,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -707,7 +717,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -732,19 +742,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -769,7 +779,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -788,21 +798,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 12:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-04": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -821,7 +841,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -840,7 +860,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -859,7 +879,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -878,7 +898,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -895,28 +915,28 @@
     "status": "open"
    },
    "jingu": {
-    "basis": "planned",
+    "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
-    "method": "",
-    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "method": "ai",
+    "note": "お知らせ欄より：年末年始特別営業(営業開始30分前より入場可能)",
     "resurfacing": [],
     "sessions": [
      {
       "end": "18:00",
-      "note": "",
+      "note": "整氷 14:30・16:15",
       "rink": "main",
-      "start": "13:00"
+      "start": "12:00"
      }
     ],
-    "source_url": "https://meijijingugaien-iceskating.com/",
+    "source_url": "https://meijijingugaien-iceskating.com/news/",
     "status": "open"
    },
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -935,7 +955,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -954,7 +974,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -979,7 +999,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -991,7 +1011,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1016,19 +1036,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1047,7 +1067,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1066,21 +1086,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 13:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-05": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1099,7 +1128,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1118,7 +1147,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1137,7 +1166,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1156,7 +1185,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1173,28 +1202,28 @@
     "status": "open"
    },
    "jingu": {
-    "basis": "planned",
+    "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
-    "method": "",
-    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "method": "ai",
+    "note": "お知らせ欄より：年末年始特別営業(営業開始30分前より入場可能)",
     "resurfacing": [],
     "sessions": [
      {
       "end": "18:00",
-      "note": "",
+      "note": "整氷 14:30・16:15",
       "rink": "main",
-      "start": "13:00"
+      "start": "12:00"
      }
     ],
-    "source_url": "https://meijijingugaien-iceskating.com/",
+    "source_url": "https://meijijingugaien-iceskating.com/news/",
     "status": "open"
    },
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1213,7 +1242,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1238,7 +1267,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1263,7 +1292,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1275,7 +1304,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1300,19 +1329,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1337,7 +1366,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1356,21 +1385,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 13:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-06": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1389,7 +1427,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1408,7 +1446,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1427,7 +1465,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1446,7 +1484,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1463,28 +1501,28 @@
     "status": "open"
    },
    "jingu": {
-    "basis": "planned",
+    "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
-    "method": "",
-    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "method": "ai",
+    "note": "お知らせ欄より：年末年始特別営業(営業開始30分前より入場可能)",
     "resurfacing": [],
     "sessions": [
      {
       "end": "18:00",
-      "note": "",
+      "note": "整氷 14:30・16:15",
       "rink": "main",
-      "start": "13:00"
+      "start": "12:00"
      }
     ],
-    "source_url": "https://meijijingugaien-iceskating.com/",
+    "source_url": "https://meijijingugaien-iceskating.com/news/",
     "status": "open"
    },
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1503,7 +1541,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1528,7 +1566,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1553,7 +1591,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1565,7 +1603,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1590,19 +1628,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -1614,7 +1652,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1633,21 +1671,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-07": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1666,7 +1713,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1685,7 +1732,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1704,7 +1751,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -1723,7 +1770,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1740,28 +1787,28 @@
     "status": "open"
    },
    "jingu": {
-    "basis": "planned",
+    "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
-    "method": "",
-    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "method": "ai",
+    "note": "お知らせ欄より：年末年始特別営業(営業開始30分前より入場可能)",
     "resurfacing": [],
     "sessions": [
      {
       "end": "18:00",
-      "note": "",
+      "note": "整氷 14:30・16:15",
       "rink": "main",
-      "start": "13:00"
+      "start": "12:00"
      }
     ],
-    "source_url": "https://meijijingugaien-iceskating.com/",
+    "source_url": "https://meijijingugaien-iceskating.com/news/",
     "status": "open"
    },
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1780,7 +1827,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1799,7 +1846,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1824,7 +1871,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1836,7 +1883,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1861,19 +1908,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1892,7 +1939,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1911,21 +1958,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-08": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1944,7 +2000,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1963,7 +2019,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -1982,7 +2038,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2001,7 +2057,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2020,7 +2076,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2039,7 +2095,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2058,7 +2114,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2077,7 +2133,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2102,7 +2158,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2114,7 +2170,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2139,19 +2195,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -2163,7 +2219,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2182,21 +2238,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-09": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2215,7 +2280,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（第90回早慶アイスホッケー定期戦）",
@@ -2227,7 +2292,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2246,7 +2311,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（1/4）【申込制】",
@@ -2265,7 +2330,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2284,7 +2349,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2303,7 +2368,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2322,7 +2387,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "高校生以下滑走無料(滑走料のみ。貸し靴等は別料金)",
@@ -2341,7 +2406,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2366,7 +2431,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2378,7 +2443,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2403,19 +2468,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -2427,7 +2492,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2446,21 +2511,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-10": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2479,7 +2554,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2498,7 +2573,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2517,7 +2592,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -2536,7 +2611,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2555,7 +2630,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2574,7 +2649,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2593,7 +2668,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -2605,7 +2680,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2630,7 +2705,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2642,7 +2717,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2667,19 +2742,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2698,7 +2773,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2717,21 +2792,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 12:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-11": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2750,7 +2835,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2769,7 +2854,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2788,7 +2873,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2807,7 +2892,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2826,7 +2911,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2845,7 +2930,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2864,7 +2949,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -2876,7 +2961,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2901,7 +2986,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2913,7 +2998,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2938,19 +3023,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -2969,7 +3054,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2988,21 +3073,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 13:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-12": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3021,7 +3115,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3040,7 +3134,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -3052,7 +3146,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -3071,7 +3165,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3090,7 +3184,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3109,7 +3203,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3128,7 +3222,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3147,7 +3241,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3172,7 +3266,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3184,7 +3278,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3209,19 +3303,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3240,7 +3334,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3259,21 +3353,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-13": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3292,7 +3395,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3311,7 +3414,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3330,7 +3433,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3349,7 +3452,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3368,7 +3471,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3387,7 +3490,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3406,7 +3509,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3425,7 +3528,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3450,7 +3553,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3462,7 +3565,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3487,19 +3590,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3518,7 +3621,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3537,21 +3640,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-14": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3570,7 +3682,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3589,7 +3701,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -3601,7 +3713,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -3620,7 +3732,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3639,7 +3751,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3658,7 +3770,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3677,7 +3789,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3696,7 +3808,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3721,7 +3833,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3733,7 +3845,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "専用利用の時間あり",
@@ -3758,19 +3870,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -3782,7 +3894,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3801,21 +3913,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-15": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3834,7 +3955,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3853,7 +3974,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3872,7 +3993,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3891,7 +4012,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3910,7 +4031,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3929,7 +4050,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3948,7 +4069,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3967,7 +4088,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -3992,7 +4113,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4004,7 +4125,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4029,19 +4150,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -4060,7 +4181,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4079,21 +4200,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-16": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4112,7 +4242,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：貸切営業",
@@ -4124,7 +4254,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4143,7 +4273,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（2/4）【申込制】",
@@ -4162,7 +4292,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4181,7 +4311,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4200,7 +4330,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4219,7 +4349,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -4231,7 +4361,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4256,7 +4386,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4268,7 +4398,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4293,19 +4423,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4324,7 +4454,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4343,21 +4473,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-17": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4376,7 +4516,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4395,7 +4535,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4414,7 +4554,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -4433,7 +4573,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4452,7 +4592,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4471,7 +4611,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4490,7 +4630,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -4502,7 +4642,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4527,7 +4667,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4539,7 +4679,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4564,19 +4704,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -4588,7 +4728,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4607,21 +4747,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 12:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-18": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4640,7 +4790,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4659,7 +4809,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4678,7 +4828,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4697,7 +4847,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4716,7 +4866,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4735,7 +4885,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4754,7 +4904,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4773,7 +4923,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4798,7 +4948,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4810,7 +4960,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "専用利用の時間あり",
@@ -4835,19 +4985,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -4859,7 +5009,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4878,21 +5028,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-19": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4911,7 +5070,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -4930,7 +5089,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -4942,7 +5101,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -4961,7 +5120,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4980,7 +5139,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4999,7 +5158,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5018,7 +5177,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5037,7 +5196,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5062,7 +5221,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5074,7 +5233,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "専用利用の時間あり",
@@ -5099,19 +5258,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5130,7 +5289,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5149,21 +5308,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-20": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5182,7 +5350,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5201,7 +5369,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5220,7 +5388,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5239,7 +5407,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5258,7 +5426,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5277,7 +5445,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5296,7 +5464,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5315,7 +5483,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5340,7 +5508,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5352,7 +5520,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5377,19 +5545,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5408,7 +5576,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5427,21 +5595,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-21": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5460,7 +5637,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5479,7 +5656,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -5491,7 +5668,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -5510,7 +5687,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5529,7 +5706,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5548,7 +5725,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5567,7 +5744,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5586,7 +5763,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5611,7 +5788,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5623,7 +5800,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5648,19 +5825,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -5672,7 +5849,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5691,21 +5868,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-22": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5724,7 +5910,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5743,7 +5929,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5762,7 +5948,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5781,7 +5967,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5800,7 +5986,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5819,7 +6005,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5838,7 +6024,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5857,7 +6043,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5882,7 +6068,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5894,7 +6080,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -5919,19 +6105,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5950,7 +6136,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5969,21 +6155,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-23": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6002,7 +6197,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（EXTREME ICE HOCKEY LEAGUE）",
@@ -6014,7 +6209,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6033,7 +6228,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00-10:30 幼児スケート教室（3/4）【申込制】",
@@ -6052,7 +6247,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6071,7 +6266,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6090,7 +6285,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6109,7 +6304,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "高校生以下滑走無料(滑走料のみ。貸し靴等は別料金)",
@@ -6128,7 +6323,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6153,7 +6348,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6165,7 +6360,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6190,19 +6385,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -6214,7 +6409,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6233,21 +6428,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-24": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6266,7 +6471,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（EXTREME ICE HOCKEY LEAGUE）",
@@ -6278,7 +6483,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6297,7 +6502,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -6316,7 +6521,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6335,7 +6540,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6354,7 +6559,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6373,7 +6578,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6392,7 +6597,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6417,7 +6622,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6429,7 +6634,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6454,19 +6659,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -6478,7 +6683,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6497,21 +6702,31 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "12:15",
+     "14:15"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "ワンポイントレッスン 12:30～",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-25": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6530,7 +6745,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6549,7 +6764,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6568,7 +6783,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6587,7 +6802,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6606,7 +6821,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6625,7 +6840,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6644,7 +6859,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6663,7 +6878,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6688,7 +6903,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6700,7 +6915,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6725,19 +6940,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -6756,7 +6971,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6775,21 +6990,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-26": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6808,7 +7032,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6827,7 +7051,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -6839,7 +7063,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（アイスホッケー）",
@@ -6858,7 +7082,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6877,7 +7101,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6896,7 +7120,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6915,7 +7139,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -6934,7 +7158,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6959,7 +7183,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6971,7 +7195,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -6996,19 +7220,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7033,7 +7257,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -7052,21 +7276,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-27": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -7085,7 +7318,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7104,7 +7337,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7123,7 +7356,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7142,7 +7375,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7161,7 +7394,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -7180,7 +7413,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -7199,7 +7432,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7218,7 +7451,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7243,7 +7476,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -7255,7 +7488,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7280,19 +7513,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7317,7 +7550,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -7336,21 +7569,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "13:00"
+    ],
+    "sessions": [
+     {
+      "end": "16:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-28": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -7369,7 +7611,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7388,7 +7630,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "教室貸切",
@@ -7400,7 +7642,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "18:00-19:30 ジュニアスケート教室（フィギュア・スピード）",
@@ -7419,7 +7661,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7438,7 +7680,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -7457,7 +7699,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -7476,7 +7718,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7495,7 +7737,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7520,7 +7762,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -7532,7 +7774,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7557,19 +7799,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -7581,7 +7823,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -7600,21 +7842,30 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
-    "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
-    "resurfacing": [],
-    "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "fetched_at": "2026-12-28T16:25:15+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [
+     "15:45"
+    ],
+    "sessions": [
+     {
+      "end": "18:30",
+      "note": "",
+      "rink": "main",
+      "start": "12:30"
+     }
+    ],
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "open"
    }
   },
   "2027-01-29": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -7633,7 +7884,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：貸切営業",
@@ -7645,7 +7896,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7664,7 +7915,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7683,7 +7934,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7702,7 +7953,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -7721,7 +7972,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -7740,7 +7991,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7759,7 +8010,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7784,7 +8035,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -7796,7 +8047,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7821,19 +8072,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -7858,7 +8109,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -7877,21 +8128,21 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "国民スポーツ大会（アイスホッケー競技会場）のため全営業休止",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "closed"
    }
   },
   "2027-01-30": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -7910,7 +8161,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（アジアリーグアイスホッケー2026-2027）",
@@ -7922,7 +8173,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -7941,7 +8192,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "基礎スケート相模原教室。9:00-10:30 幼児スケート教室（4/4）【申込制】",
@@ -7960,7 +8211,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -7979,7 +8230,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -7998,7 +8249,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -8017,7 +8268,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -8029,7 +8280,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8054,7 +8305,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -8066,7 +8317,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8091,19 +8342,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8122,7 +8373,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -8141,21 +8392,21 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "国民スポーツ大会（アイスホッケー競技会場）のため全営業休止",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "closed"
    }
   },
   "2027-01-31": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -8174,7 +8425,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（アジアリーグアイスホッケー2026-2027）",
@@ -8186,7 +8437,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8205,7 +8456,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00-9:00 早朝スケート教室",
@@ -8224,7 +8475,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8243,7 +8494,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -8262,7 +8513,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -8281,7 +8532,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "ai",
     "note": "一般利用不可",
@@ -8293,7 +8544,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8318,7 +8569,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -8330,7 +8581,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8355,19 +8606,19 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
-    "note": "まだ公開されていません",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
     "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
-    "status": "unpublished"
+    "status": "unknown"
    },
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
     "method": "",
     "note": "一般滑走なし",
@@ -8379,7 +8630,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -8398,14 +8649,14 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-28T08:41:56+09:00",
+    "fetched_at": "2026-12-28T16:25:15+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "国民スポーツ大会（アイスホッケー競技会場）のため全営業休止",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/dd54c43b344520385d86859038250db9-1.pdf",
+    "status": "closed"
    }
   }
  },
