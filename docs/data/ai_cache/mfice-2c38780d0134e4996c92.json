@@ -1,0 +1,529 @@
+{
+ "rink_id": "mfice",
+ "created_on": "2026-12-29",
+ "used_on": "2026-12-29",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 2683,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3495,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "result": {
+  "year": 2027,
+  "month": 1,
+  "days": [
+   {
+    "date": "2027-01-01",
+    "status": "closed",
+    "sessions": [],
+    "resurfacing": [],
+    "note": "A・Bリンクとも休止"
+   },
+   {
+    "date": "2027-01-02",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:15",
+      "end": "17:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-03",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "11:00",
+      "end": "15:45",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-04",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "13:00",
+      "end": "15:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-05",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-06",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-07",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-08",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-09",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:15",
+      "end": "17:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "15:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-10",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:00",
+      "end": "15:45",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-11",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "11:00",
+      "end": "15:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-12",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-13",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-14",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-15",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-16",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:15",
+      "end": "17:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "15:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-17",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:00",
+      "end": "15:45",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-18",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-19",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-20",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-21",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-22",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-23",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:15",
+      "end": "17:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "15:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-24",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:00",
+      "end": "15:45",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-25",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-26",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-27",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-28",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-29",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "sub",
+      "start": "12:00",
+      "end": "17:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": "Aリンクの記載なし"
+   },
+   {
+    "date": "2027-01-30",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:15",
+      "end": "17:00",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "15:45",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-01-31",
+    "status": "open",
+    "sessions": [
+     {
+      "rink": "main",
+      "start": "12:00",
+      "end": "15:45",
+      "note": ""
+     },
+     {
+      "rink": "sub",
+      "start": "10:00",
+      "end": "17:00",
+      "note": ""
+     }
+    ],
+    "resurfacing": [],
+    "note": ""
+   }
+  ],
+  "confidence": "high",
+  "notes": "1月1日は「休止」のため closed。Aリンクの欄が空の平日（火〜金、および1/18〜1/29の月〜金）はAリンクの一般営業なしと解釈し、Bリンクのみ記載。整氷時刻の記載はないため resurfacing は空。「予約不要」の注記あり。"
+ }
+}
