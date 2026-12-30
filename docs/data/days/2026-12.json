@@ -8292,7 +8292,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -8311,7 +8311,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：大会（東京都秋季少年アイスホッケー大会）",
@@ -8323,7 +8323,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -8342,7 +8342,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "通常営業",
@@ -8361,9 +8361,9 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
-    "method": "ai",
+    "method": "",
     "note": "",
     "resurfacing": [],
     "sessions": [
@@ -8380,7 +8380,7 @@
    "jingu": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "お知らせ欄より：年末年始特別営業(平日通常は13:00開始)",
@@ -8399,7 +8399,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -8418,7 +8418,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8437,7 +8437,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8462,7 +8462,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "冬休み期間の時間帯",
@@ -8487,7 +8487,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8512,7 +8512,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -8524,7 +8524,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -8543,7 +8543,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "休場日",
@@ -8555,7 +8555,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8578,7 +8578,7 @@
    "aqua": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "お知らせ欄より：年末年始営業時間のため一般営業時間変更(15:00まで)。レストランは休業",
@@ -8597,7 +8597,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：リンクメンテナンス",
@@ -8609,7 +8609,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -8628,7 +8628,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "ai",
     "note": "休館日（12/31〜1/1の2日間）",
@@ -8640,7 +8640,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8659,7 +8659,7 @@
    "jingu": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "お知らせ欄より：年末年始特別営業(平日通常は13:00開始)",
@@ -8678,7 +8678,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -8697,7 +8697,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8716,7 +8716,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8741,7 +8741,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "ai",
     "note": "大晦日。サブの終了が早い",
@@ -8766,7 +8766,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8791,7 +8791,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -8803,7 +8803,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -8815,7 +8815,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "",
     "note": "休場日",
@@ -8827,7 +8827,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-30T02:07:47+09:00",
+    "fetched_at": "2026-12-30T10:16:57+09:00",
     "main_open": false,
     "method": "ai",
     "note": "年末休業",
