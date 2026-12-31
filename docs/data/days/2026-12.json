@@ -8578,7 +8578,7 @@
    "aqua": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "ai",
     "note": "お知らせ欄より：年末営業時間短縮(一般営業時間変更)",
@@ -8597,7 +8597,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "",
     "note": "一般営業お休み：リンクメンテナンス",
@@ -8609,7 +8609,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "",
     "note": "年末年始特別一般公開",
@@ -8628,7 +8628,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "ai",
     "note": "休館日（12/31〜1/1の2日間）",
@@ -8640,7 +8640,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8659,7 +8659,7 @@
    "jingu": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "ai",
     "note": "お知らせ欄より：年末年始特別営業(通常は平日13:00開始)。営業開始30分前より入場可能",
@@ -8678,7 +8678,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -8697,7 +8697,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -8716,7 +8716,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8741,32 +8741,19 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
-    "main_open": true,
-    "method": "ai",
-    "note": "大晦日。サブの終了が早い",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
     "resurfacing": [],
-    "sessions": [
-     {
-      "end": "15:00",
-      "note": "",
-      "rink": "main",
-      "start": "11:00"
-     },
-     {
-      "end": "15:00",
-      "note": "",
-      "rink": "sub",
-      "start": "10:00"
-     }
-    ],
-    "source_url": "https://mf-ice.com/wp-content/uploads/2026/11/一般営業カレンダー2026.12.pdf",
-    "status": "open"
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
    },
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": true,
     "method": "",
     "note": "",
@@ -8791,7 +8778,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -8803,7 +8790,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -8815,7 +8802,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "",
     "note": "休場日",
@@ -8827,7 +8814,7 @@
    "yokohama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2026-12-31T09:58:56+09:00",
+    "fetched_at": "2026-12-31T19:34:40+09:00",
     "main_open": false,
     "method": "ai",
     "note": "年末休業",
