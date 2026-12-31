@@ -1,0 +1,6263 @@
+{
+ "days": {
+  "2027-02-01": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "17:45〜19:30はリンク1/3をバッジテスト練習会で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-02": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "9:00〜11:30、12:30〜15:00はリンク2/3を小学校スケート教室で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-03": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "17:45〜19:30はリンク1/3をバッジテスト練習会で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-04": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "9:00〜11:30、12:30〜15:00はリンク2/3を小学校スケート教室で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-05": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-06": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "9:00〜10:30 幼児スケート教室(1/4)【申込制】あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-07": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "7:00〜9:00 早朝スケート教室あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "10:30〜15:30は指導員が巡回レッスン",
+      "rink": "main",
+      "start": "9:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-08": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "17:45〜19:30はリンク1/3をバッジテスト練習会で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-09": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "9:00〜11:30、12:30〜15:00はリンク2/3を小学校スケート教室で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-10": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "17:45〜19:30はリンク1/3をバッジテスト練習会で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-11": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "10:30〜15:30は指導員が巡回レッスン",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-12": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-13": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "9:00〜10:30 幼児スケート教室(2/4)【申込制】あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-14": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "ai",
+    "note": "団体貸切のため終日営業休止(第63回相模原市民スケート選手権大会)",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "closed"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-15": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "17:45〜19:30はリンク1/3をバッジテスト練習会で使用",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "休館日",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "closed"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-16": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-17": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-18": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-19": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-20": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "ai",
+    "note": "団体貸切のため終日営業休止(神奈川県スケート連盟ショートトラック教室2)",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "closed"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-21": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "7:00〜9:00 早朝スケート教室あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "10:30〜15:30は指導員が巡回レッスン",
+      "rink": "main",
+      "start": "9:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-22": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-23": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "10:30〜15:30は指導員が巡回レッスン",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-24": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-25": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-26": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:00",
+      "note": "",
+      "rink": "main",
+      "start": "13:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-27": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "9:00〜10:30 幼児スケート教室(4/4)【申込制】あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "",
+      "rink": "main",
+      "start": "8:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  },
+  "2027-02-28": {
+   "aqua": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "http://www.aquarink-chiba.jp/news01/news.php",
+    "status": "open"
+   },
+   "daido": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/icearena/",
+    "status": "unpublished"
+   },
+   "edogawa": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.edogawa-sportsland.com/",
+    "status": "unpublished"
+   },
+   "ginga": {
+    "basis": "confirmed",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "ai",
+    "note": "7:00〜9:00 早朝スケート教室あり",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "19:30",
+      "note": "10:30〜15:30は指導員が巡回レッスン",
+      "rink": "main",
+      "start": "9:30"
+     }
+    ],
+    "source_url": "https://drive.google.com/uc?export=download&id=16j96VxRUTvzxPV4jVKCOR-tuy2chK4Ei",
+    "status": "open"
+   },
+   "higashiyamato": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.seibu-leisure.co.jp/web/iceskate/index.html#a-06",
+    "status": "unpublished"
+   },
+   "jingu": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "18:00",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "https://meijijingugaien-iceskating.com/",
+    "status": "open"
+   },
+   "kirifuri": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "15:30",
+      "note": "",
+      "rink": "main",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://www.kousha.or.jp/news_list.php",
+    "status": "open"
+   },
+   "kosesp": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.kose-sp.pref.yamanashi.jp/",
+    "status": "unpublished"
+   },
+   "maorink": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://maorink.com/public-skating/",
+    "status": "unpublished"
+   },
+   "mfice": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://mf-ice.com/#user-guide",
+    "status": "unpublished"
+   },
+   "saitama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:45",
+      "note": "",
+      "rink": "sub",
+      "start": "10:00"
+     }
+    ],
+    "source_url": "http://saitama-icearena.com/calender.html",
+    "status": "open"
+   },
+   "shinyoko": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://www.princehotels.co.jp/skate/shinyokohama/general.html",
+    "status": "unknown"
+   },
+   "tatsumi": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://ia-tatsumi.tokyo/#anc01",
+    "status": "unpublished"
+   },
+   "utsunomiya": {
+    "basis": "planned",
+    "confidence": "medium",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": true,
+    "method": "",
+    "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
+    "resurfacing": [],
+    "sessions": [
+     {
+      "end": "17:00",
+      "note": "",
+      "rink": "main",
+      "start": "9:00"
+     }
+    ],
+    "source_url": "https://www.miya-sp.jp/topics/news/",
+    "status": "open"
+   },
+   "yokohama": {
+    "basis": "confirmed",
+    "confidence": "high",
+    "fetched_at": "2027-01-01T02:06:23+09:00",
+    "main_open": false,
+    "method": "",
+    "note": "まだ公開されていません",
+    "resurfacing": [],
+    "sessions": [],
+    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
+    "status": "unpublished"
+   }
+  }
+ },
+ "month": "2027-02"
+}
