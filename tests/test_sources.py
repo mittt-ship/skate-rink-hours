@@ -125,3 +125,16 @@ def test_yokohama_month_link_with_space(monkeypatch):
     monkeypatch.setattr(documents, "fetch_text", lambda url: html)
     docs = documents.find_documents("yokohama", TODAY)
     assert [(y, m) for y, m, _, _ in docs] == [(2027, 1)]
+
+
+def test_manual_file_rows():
+    from pathlib import Path
+    manual = rules.read_manual_file(Path(__file__).resolve().parent.parent / "manual" / "manual.csv")
+    sy = manual["shinyoko"]
+    r = rules.manual_day(sy[dt.date(2027, 1, 17)], "u", "公式PDFから管理者が入力")
+    assert sess(r) == [("main", "10:15", "16:00")] and r.resurfacing == ["12:00", "14:00"]
+    assert rules.manual_day(sy[dt.date(2027, 1, 1)], "u").status == CLOSED
+    k = rules.kirifuri(dt.date(2027, 1, 1), dt.date(2027, 1, 31), "u", manual)
+    assert k[dt.date(2027, 1, 9)].status == CLOSED
+    assert sess(k[dt.date(2027, 1, 12)]) == [("main", "10:00", "13:00")]
+    assert k[dt.date(2027, 1, 18)].basis == CONFIRMED

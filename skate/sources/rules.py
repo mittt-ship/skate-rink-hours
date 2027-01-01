@@ -54,10 +54,11 @@ def _second_monday_of_may(year: int) -> dt.date:
 
 
 def read_manual_sheet(csv_text: str) -> dict:
-    """スプレッドシート（CSV）を {施設ID: {日付: [行, ...]}} にする。"""
+    """スプレッドシート（CSV）を {施設ID: {日付: [行, ...]}} にする。"#" で始まる行は説明として読み飛ばす。"""
     data: dict = {}
     # 1行がA列の1セルにまとめて入力されていても読めるよう、セル内のカンマでもう一度分割する
     lines = []
+    csv_text = "\n".join(l for l in csv_text.splitlines() if not l.lstrip().startswith("#"))
     for cells in csv.reader(io.StringIO(csv_text)):
         if len(cells) == 1 and "," in cells[0]:
             cells = next(csv.reader([cells[0]]))
@@ -76,6 +77,30 @@ def read_manual_sheet(csv_text: str) -> dict:
     return data
 
 
+def merge_manual(*sources: dict) -> dict:
+    """手入力データを重ねる。後ろの資料に同じ施設・同じ日の行があれば、そちらで置き換える。"""
+    out: dict = {}
+    for src in sources:
+        for rink, days in src.items():
+            out.setdefault(rink, {}).update(days)
+    return out
+
+
+def manual_day(rows: list, url: str, label: str = "手入力の営業カレンダー"):
+    """手入力の行から1日分のレコードを作る。"""
+    sessions = [Session(r["start"], r["end"], "main", "")
+                for r in rows if r.get("start") and r.get("end")]
+    words = " ".join((r.get("status", "") + " " + r.get("note", "")).strip() for r in rows).strip()
+    resurf = [t for r in rows for t in (r.get("resurfacing") or "").split()]
+    if not sessions and any(k in words for k in ("なし", "休", "閉", "貸切", "×", "✖")):
+        return simple_day(CLOSED, url, words.replace("営業なし", "").strip() or "営業なし（手入力）")
+    if sessions:
+        extra = " ".join(r.get("note", "") for r in rows if r.get("note")).strip()
+        note = label + (f"（{extra}）" if extra else "")
+        return open_day(sessions, url, note=note, resurfacing=resurf)
+    return simple_day(UNKNOWN, url, f"手入力の時間が空欄（{words or '記入なし'}）")
+
+
 def kirifuri(start, end, url, manual: dict):
     entries = manual.get("kirifuri", {})
     out = {}
@@ -85,15 +110,7 @@ def kirifuri(start, end, url, manual: dict):
             continue
         rows = entries.get(d)
         if rows:
-            sessions = [Session(r["start"], r["end"], "main", r.get("note", ""))
-                        for r in rows if r.get("start") and r.get("end")]
-            words = " ".join(r.get("status", "") + " " + r.get("note", "") for r in rows)
-            if not sessions and any(k in words for k in ("なし", "休", "閉", "貸切", "×", "✖")):
-                out[d] = simple_day(CLOSED, url, words.replace("営業なし", "").strip() or "営業なし（手入力）")
-            elif sessions:
-                out[d] = open_day(sessions, url, note="手入力の営業カレンダー")
-            else:
-                out[d] = simple_day(UNKNOWN, url, f"手入力の時間が空欄（{words.strip() or '記入なし'}）")
+            out[d] = manual_day(rows, url)
         else:
             out[d] = open_day([Session("10:00", "15:30")], url, basis=PLANNED, confidence="medium",
                               note="基本営業時間からの予定（公式の営業カレンダーで確認してください）")
@@ -120,6 +137,15 @@ def pending(rink_id, start, end, url):
         else:
             out[d] = simple_day(UNKNOWN, url, "PDFの読み取りは準備中です。公式サイトで確認してください")
     return out
+
+
+def read_manual_file(path) -> dict:
+    """リポジトリの manual/manual.csv（管理者が公式資料から入力したもの）を読む。"""
+    try:
+        with open(path, encoding="utf-8-sig") as f:
+            return read_manual_sheet(f.read())
+    except FileNotFoundError:
+        return {}
 
 
 def fetch_manual_sheet(csv_url: str) -> dict:

@@ -47,14 +47,22 @@ def higashiyamato(today, end, url, hour):
     return days
 
 
-def blocked_ok(rid, today, end, url):
-    """サイトがアクセス制限をかけている施設は、制限を回避せず「取得できない」と表示する。"""
+def blocked_ok(rid, today, end, url, manual):
+    """サイトがアクセス制限をかけている施設は、制限を回避しない。
+    管理者が公式資料から手入力した日はそれを使い、それ以外の日は「取得できない」と表示する。"""
     try:
         return documents.fetch_monthly(RINK_BY_ID[rid], today, end, today)
-    except documents.AccessBlocked as e:
-        warnings[rid] = str(e)
+    except documents.AccessBlocked:
+        entries = manual.get(rid, {})
         note = "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください"
-        return {d: simple_day(UNKNOWN, url, note) for d in date_range(today, end)}
+        out = {}
+        for d in date_range(today, end):
+            rows = entries.get(d)
+            out[d] = rules.manual_day(rows, url, "公式PDFから管理者が入力") if rows else simple_day(UNKNOWN, url, note)
+        missing = [d for d in date_range(today, end) if d not in entries and d.month == today.month]
+        if missing:
+            warnings[rid] = "公式サイトが自動での取得を制限しているため、今月は手入力のない日を表示できません"
+        return out
 
 
 def main():
@@ -64,11 +72,12 @@ def main():
     fetched_at = now.isoformat()
     sheet_url = os.environ.get("MANUAL_SHEET_CSV_URL", "")
 
+    repo_manual = rules.read_manual_file(Path(__file__).resolve().parent.parent / "manual" / "manual.csv")
     try:
-        manual = rules.fetch_manual_sheet(sheet_url)
+        manual = rules.merge_manual(repo_manual, rules.fetch_manual_sheet(sheet_url))
         manual_error = None
     except Exception as e:  # noqa: BLE001
-        manual, manual_error = {}, f"{type(e).__name__}: {e}"
+        manual, manual_error = repo_manual, f"{type(e).__name__}: {e}"
 
     sources = {
         "jingu": lambda url: with_news("jingu", html_pages.fetch_jingu(today, end, url, today), today, end),
@@ -79,7 +88,7 @@ def main():
         "edogawa": lambda url: html_pages.fetch_edogawa(today, end, url, today),
         "mfice": lambda url: documents.fetch_monthly(RINK_BY_ID["mfice"], today, end, today),
         "aqua": lambda url: with_news("aqua", rules.aqua(today, end, url), today, end),
-        "shinyoko": lambda url: blocked_ok("shinyoko", today, end, url),
+        "shinyoko": lambda url: blocked_ok("shinyoko", today, end, url, manual),
         "yokohama": lambda url: documents.fetch_monthly(RINK_BY_ID["yokohama"], today, end, today),
         "ginga": lambda url: documents.fetch_monthly(
             RINK_BY_ID["ginga"], today, end, today,

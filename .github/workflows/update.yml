@@ -13,6 +13,7 @@ on:
       - skate/**
       - scripts/fetch.py
       - requirements.txt
+      - manual/**
 
 permissions:
   contents: write
