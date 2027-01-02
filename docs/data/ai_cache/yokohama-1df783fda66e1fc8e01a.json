@@ -1,0 +1,226 @@
+{
+ "rink_id": "yokohama",
+ "created_on": "2027-01-02",
+ "used_on": "2027-01-02",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 3457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1378,
+  "output_tokens_details": {
+   "thinking_tokens": 115
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "result": {
+  "year": 2027,
+  "month": 2,
+  "days": [
+   {
+    "date": "2027-02-01",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-02",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-03",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-04",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-05",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-06",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-07",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-08",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-09",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-10",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-11",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-12",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-13",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-14",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-15",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-16",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-17",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-18",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-19",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-20",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-21",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-22",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-23",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-24",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-25",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-26",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-27",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   },
+   {
+    "date": "2027-02-28",
+    "status": "unknown",
+    "sessions": [],
+    "resurfacing": [],
+    "note": ""
+   }
+  ],
+  "confidence": "low",
+  "notes": "提供された資料は2026年2月のカレンダーであり、2027年2月のスケジュールは記載されていません。2026年と2027年では曜日配置も異なるため、2026年のデータを流用せず、推測を避けて全日 unknown としました。2027年2月分のカレンダーがあれば改めて読み取れます。"
+ }
+}

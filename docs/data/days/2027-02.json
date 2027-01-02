@@ -4,7 +4,7 @@
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -23,7 +23,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -35,7 +35,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -47,7 +47,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -66,7 +66,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -78,7 +78,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -97,7 +97,7 @@
    "kirifuri": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "手入力の営業カレンダー",
@@ -116,7 +116,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -128,7 +128,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -140,7 +140,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -152,7 +152,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -171,7 +171,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -183,7 +183,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -195,7 +195,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -213,22 +213,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-02": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -247,7 +247,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -259,7 +259,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -271,7 +271,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -290,7 +290,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -302,7 +302,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -321,7 +321,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -340,7 +340,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -352,7 +352,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -364,7 +364,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -376,7 +376,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -395,7 +395,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -407,7 +407,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -419,7 +419,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -437,22 +437,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-03": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -471,7 +471,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -483,7 +483,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -495,7 +495,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -514,7 +514,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -526,7 +526,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -545,7 +545,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -564,7 +564,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -576,7 +576,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -588,7 +588,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -600,7 +600,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -619,7 +619,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -631,7 +631,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -643,7 +643,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -661,22 +661,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-04": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -695,7 +695,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -707,7 +707,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -719,7 +719,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -738,7 +738,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -750,7 +750,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -769,7 +769,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -788,7 +788,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -800,7 +800,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -812,7 +812,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -824,7 +824,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -843,7 +843,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -855,7 +855,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -867,7 +867,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -885,22 +885,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-05": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -919,7 +919,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -931,7 +931,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -943,7 +943,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -962,7 +962,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -974,7 +974,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -993,7 +993,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1012,7 +1012,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1024,7 +1024,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1036,7 +1036,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1048,7 +1048,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1067,7 +1067,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -1079,7 +1079,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1091,7 +1091,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1109,22 +1109,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-06": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1143,7 +1143,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1155,7 +1155,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1167,7 +1167,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00〜10:30 幼児スケート教室(1/4)【申込制】あり",
@@ -1186,7 +1186,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1198,7 +1198,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1217,7 +1217,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1236,7 +1236,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1248,7 +1248,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1260,7 +1260,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1272,7 +1272,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1291,7 +1291,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -1303,7 +1303,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1315,7 +1315,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1333,22 +1333,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-07": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1367,7 +1367,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1379,7 +1379,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1391,7 +1391,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00〜9:00 早朝スケート教室あり",
@@ -1410,7 +1410,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1422,7 +1422,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1441,7 +1441,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1460,7 +1460,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1472,7 +1472,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1484,7 +1484,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1496,7 +1496,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1515,7 +1515,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -1527,7 +1527,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1539,7 +1539,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1557,22 +1557,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-08": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1591,7 +1591,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1603,7 +1603,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1615,7 +1615,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1634,7 +1634,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1646,7 +1646,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1665,7 +1665,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1684,7 +1684,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1696,7 +1696,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1708,7 +1708,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1720,7 +1720,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1739,7 +1739,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -1751,7 +1751,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1763,7 +1763,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -1781,22 +1781,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-09": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -1815,7 +1815,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1827,7 +1827,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1839,7 +1839,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -1858,7 +1858,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1870,7 +1870,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -1889,7 +1889,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -1908,7 +1908,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1920,7 +1920,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1932,7 +1932,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1944,7 +1944,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -1963,7 +1963,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -1975,7 +1975,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -1987,7 +1987,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2005,22 +2005,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-10": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2039,7 +2039,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2051,7 +2051,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2063,7 +2063,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2082,7 +2082,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2094,7 +2094,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2113,7 +2113,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2132,7 +2132,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2144,7 +2144,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2156,7 +2156,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2168,7 +2168,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -2187,7 +2187,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -2199,7 +2199,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2211,7 +2211,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2229,22 +2229,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-11": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2263,7 +2263,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2275,7 +2275,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2287,7 +2287,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2306,7 +2306,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2318,7 +2318,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2337,7 +2337,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2356,7 +2356,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2368,7 +2368,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2380,7 +2380,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2392,7 +2392,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -2411,7 +2411,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -2423,7 +2423,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2435,7 +2435,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2453,22 +2453,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-12": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2487,7 +2487,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2499,7 +2499,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2511,7 +2511,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -2530,7 +2530,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2542,7 +2542,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2561,7 +2561,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2580,7 +2580,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2592,7 +2592,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2604,7 +2604,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2616,7 +2616,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -2635,7 +2635,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -2647,7 +2647,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2659,7 +2659,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2677,22 +2677,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-13": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2711,7 +2711,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2723,7 +2723,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2735,7 +2735,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00〜10:30 幼児スケート教室(2/4)【申込制】あり",
@@ -2754,7 +2754,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2766,7 +2766,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -2785,7 +2785,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -2804,7 +2804,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2816,7 +2816,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2828,7 +2828,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2840,7 +2840,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -2859,7 +2859,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -2871,7 +2871,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2883,7 +2883,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -2901,22 +2901,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-14": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -2935,7 +2935,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2947,7 +2947,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2959,7 +2959,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "ai",
     "note": "団体貸切のため終日営業休止(第63回相模原市民スケート選手権大会)",
@@ -2971,7 +2971,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -2983,7 +2983,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3002,7 +3002,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3021,7 +3021,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3033,7 +3033,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3045,7 +3045,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3057,7 +3057,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3076,7 +3076,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -3088,7 +3088,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3100,7 +3100,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3118,22 +3118,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-15": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3152,7 +3152,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3164,7 +3164,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3176,7 +3176,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3195,7 +3195,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3207,7 +3207,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3226,7 +3226,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3245,7 +3245,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3257,7 +3257,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3269,7 +3269,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3281,7 +3281,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3300,7 +3300,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -3312,7 +3312,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "休館日",
@@ -3324,7 +3324,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3342,22 +3342,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-16": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3376,7 +3376,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3388,7 +3388,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3400,7 +3400,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3419,7 +3419,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3431,7 +3431,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3450,7 +3450,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3469,7 +3469,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3481,7 +3481,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3493,7 +3493,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3505,7 +3505,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3524,7 +3524,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -3536,7 +3536,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3548,7 +3548,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3566,22 +3566,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-17": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3600,7 +3600,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3612,7 +3612,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3624,7 +3624,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3643,7 +3643,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3655,7 +3655,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3674,7 +3674,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3693,7 +3693,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3705,7 +3705,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3717,7 +3717,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3729,7 +3729,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3748,7 +3748,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -3760,7 +3760,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3772,7 +3772,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -3790,22 +3790,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-18": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -3824,7 +3824,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3836,7 +3836,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3848,7 +3848,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -3867,7 +3867,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3879,7 +3879,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -3898,7 +3898,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -3917,7 +3917,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3929,7 +3929,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3941,7 +3941,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3953,7 +3953,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -3972,7 +3972,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -3984,7 +3984,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -3996,7 +3996,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4014,22 +4014,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-19": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4048,7 +4048,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4060,7 +4060,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4072,7 +4072,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4091,7 +4091,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4103,7 +4103,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4122,7 +4122,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4141,7 +4141,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4153,7 +4153,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4165,7 +4165,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4177,7 +4177,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -4196,7 +4196,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -4208,7 +4208,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4220,7 +4220,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4238,22 +4238,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-20": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4272,7 +4272,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4284,7 +4284,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4296,7 +4296,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "ai",
     "note": "団体貸切のため終日営業休止(神奈川県スケート連盟ショートトラック教室2)",
@@ -4308,7 +4308,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4320,7 +4320,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4339,7 +4339,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4358,7 +4358,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4370,7 +4370,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4382,7 +4382,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4394,7 +4394,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -4413,7 +4413,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -4425,7 +4425,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4437,7 +4437,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4455,22 +4455,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-21": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4489,7 +4489,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4501,7 +4501,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4513,7 +4513,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00〜9:00 早朝スケート教室あり",
@@ -4532,7 +4532,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4544,7 +4544,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4563,7 +4563,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4582,7 +4582,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4594,7 +4594,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4606,7 +4606,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4618,7 +4618,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -4637,7 +4637,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -4649,7 +4649,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4661,7 +4661,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4679,22 +4679,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-22": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4713,7 +4713,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4725,7 +4725,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4737,7 +4737,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4756,7 +4756,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4768,7 +4768,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -4787,7 +4787,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -4806,7 +4806,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4818,7 +4818,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4830,7 +4830,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4842,7 +4842,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -4861,7 +4861,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -4873,7 +4873,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4885,7 +4885,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -4903,22 +4903,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-23": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -4937,7 +4937,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4949,7 +4949,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4961,7 +4961,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -4980,7 +4980,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -4992,7 +4992,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5011,7 +5011,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5030,7 +5030,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5042,7 +5042,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5054,7 +5054,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5066,7 +5066,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5085,7 +5085,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -5097,7 +5097,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5109,7 +5109,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5127,22 +5127,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-24": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5161,7 +5161,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5173,7 +5173,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5185,7 +5185,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5204,7 +5204,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5216,7 +5216,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5235,7 +5235,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5254,7 +5254,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5266,7 +5266,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5278,7 +5278,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5290,7 +5290,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5309,7 +5309,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -5321,7 +5321,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5333,7 +5333,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5351,22 +5351,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-25": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5385,7 +5385,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5397,7 +5397,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5409,7 +5409,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5428,7 +5428,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5440,7 +5440,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5459,7 +5459,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5478,7 +5478,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5490,7 +5490,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5502,7 +5502,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5514,7 +5514,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5533,7 +5533,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -5545,7 +5545,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5557,7 +5557,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5575,22 +5575,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-26": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5609,7 +5609,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5621,7 +5621,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5633,7 +5633,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "",
@@ -5652,7 +5652,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5664,7 +5664,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5683,7 +5683,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5702,7 +5702,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5714,7 +5714,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5726,7 +5726,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5738,7 +5738,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5757,7 +5757,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -5769,7 +5769,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5781,7 +5781,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -5799,22 +5799,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-27": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -5833,7 +5833,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5845,7 +5845,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5857,7 +5857,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "9:00〜10:30 幼児スケート教室(4/4)【申込制】あり",
@@ -5876,7 +5876,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5888,7 +5888,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -5907,7 +5907,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -5926,7 +5926,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5938,7 +5938,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5950,7 +5950,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -5962,7 +5962,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -5981,7 +5981,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -5993,7 +5993,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6005,7 +6005,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6023,22 +6023,22 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   },
   "2027-02-28": {
    "aqua": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（変更はお知らせ欄で告知）",
@@ -6057,7 +6057,7 @@
    "daido": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6069,7 +6069,7 @@
    "edogawa": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6081,7 +6081,7 @@
    "ginga": {
     "basis": "confirmed",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "ai",
     "note": "7:00〜9:00 早朝スケート教室あり",
@@ -6100,7 +6100,7 @@
    "higashiyamato": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6112,7 +6112,7 @@
    "jingu": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（12月末〜3月末の平日は時間が変わることがあります）",
@@ -6131,7 +6131,7 @@
    "kirifuri": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（公式の営業カレンダーで確認してください）",
@@ -6150,7 +6150,7 @@
    "kosesp": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6162,7 +6162,7 @@
    "maorink": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6174,7 +6174,7 @@
    "mfice": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6186,7 +6186,7 @@
    "saitama": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "",
@@ -6205,7 +6205,7 @@
    "shinyoko": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "公式サイトが自動での取得を制限しているため表示できません。公式サイトで確認してください",
@@ -6217,7 +6217,7 @@
    "tatsumi": {
     "basis": "confirmed",
     "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
     "method": "",
     "note": "まだ公開されていません",
@@ -6229,7 +6229,7 @@
    "utsunomiya": {
     "basis": "planned",
     "confidence": "medium",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": true,
     "method": "",
     "note": "基本営業時間からの予定（大会などの変更はお知らせ欄で告知）",
@@ -6247,15 +6247,15 @@
    },
    "yokohama": {
     "basis": "confirmed",
-    "confidence": "high",
-    "fetched_at": "2027-01-02T10:09:56+09:00",
+    "confidence": "low",
+    "fetched_at": "2027-01-02T19:09:47+09:00",
     "main_open": false,
-    "method": "",
-    "note": "まだ公開されていません",
+    "method": "ai",
+    "note": "読み取れませんでした。公式サイトで確認してください",
     "resurfacing": [],
     "sessions": [],
-    "source_url": "https://yokohama-icearena.jp/topics/?p=8216",
-    "status": "unpublished"
+    "source_url": "https://yokohama-icearena.jp/wp/wp-content/uploads/2026/11/169c7bab4bed0ea2f627e5161041ef36.pdf",
+    "status": "unknown"
    }
   }
  },
